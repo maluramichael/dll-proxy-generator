@@ -2,6 +2,7 @@
 
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=dll-proxy-generator)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=dll-proxy-generator)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=dll-proxy-generator)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 This project creates a new dll which sits between a game and the original dll. This way you can intercept all dll calls.
@@ -57,6 +58,8 @@ loads the application directory before system32, so the proxy wins.
 Apache License 2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE). Please credit Michael Malura (malura.de) when you use this code.
 
 The generator is based on ProxiFy by Kristoffer Blasiak. The parts that come from ProxiFy stay under the license of the original article, only the modifications and additions in this repository are licensed under Apache-2.0.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=dll-proxy-generator).
 
 ## More reverse engineering projects
 
