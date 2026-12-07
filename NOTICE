@@ -1,0 +1,17 @@
+dll-proxy-generator
+Copyright 2026 Michael Malura (https://malura.de)
+
+This product includes software developed by Michael Malura.
+If you use or redistribute this code, keep this notice and credit
+Michael Malura.
+
+Third-party origin:
+The generator is based on ProxiFy by Kristoffer Blasiak
+(https://www.codeproject.com/Articles/1179147/ProxiFy-Automatic-Proxy-DLL-Generation).
+The parts that come from ProxiFy remain under the license of the original
+article and are not relicensed by this project. Michael Malura's
+modifications and additions are licensed under the Apache License 2.0
+(see LICENSE).
+
+Game data, DLLs of third parties and trademarks belong to their respective
+owners and are not covered by this license.
