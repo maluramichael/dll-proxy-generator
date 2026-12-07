@@ -1,5 +1,8 @@
 # Dll Proxy Generator
 
+[![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=dll-proxy-generator)
+[![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=dll-proxy-generator)
+
 This project creates a new dll which sits between a game and the original dll. This way you can intercept all dll calls.
 
 Game -> Your proxy dll -> Original dll
@@ -47,3 +50,17 @@ cmake --build build --config Release
 
 Copy the built proxy DLL into the game directory. The Windows DLL search order
 loads the application directory before system32, so the proxy wins.
+
+## More reverse engineering projects
+
+| Project | Game | What it is |
+| --- | --- | --- |
+| [re-evermore](https://github.com/maluramichael/re-evermore) | Secret of Evermore (SNES, 1995) | A new C++ engine that converts your own ROM once and then runs on its own data. |
+| [secret-of-evermore-re](https://github.com/maluramichael/secret-of-evermore-re) | Secret of Evermore (SNES, 1995) | Reverse engineering notes, labels and ROM extraction tools. Ships no game data. |
+| [re-sacredgold](https://github.com/maluramichael/re-sacredgold) | Sacred Gold (PC, 2004) | A from-scratch C++ engine that runs on Windows XP and modern Windows and reads the original game data. |
+| [re-gruntz](https://github.com/maluramichael/re-gruntz) | Gruntz (PC, 1999) | A from-scratch C++ engine that runs on Windows XP and reads the original game data. |
+| [re-silver](https://github.com/maluramichael/re-silver) | Silver (PC, 1999) | A from-scratch C++ engine that runs on Windows XP and reads the original game data. |
+| [re-nfsu](https://github.com/maluramichael/re-nfsu) | Need for Speed Underground (PC, 2003) | A from-scratch C++ engine that runs on Windows XP and reads the original game data. |
+| [re-stta](https://github.com/maluramichael/re-stta) | Starship Troopers: Terran Ascendancy (PC, 2000) | Full reverse engineering, rebuilding the game function by function into a native executable. |
+| [stta-community-patch](https://github.com/maluramichael/stta-community-patch) | Starship Troopers: Terran Ascendancy (PC, 2000) | Unofficial patch that restores missing menu texts, fixes the mouse and the startup crash, and runs on Windows XP. |
+| [azeroth-survivors-re](https://github.com/maluramichael/azeroth-survivors-re) | World of Warcraft 1.12.1 (PC) | A survivors roguelite running on a from-scratch WoW 1.12.1 client engine (Rust + Bevy). |
