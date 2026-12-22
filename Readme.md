@@ -53,6 +53,14 @@ cmake --build build --config Release
 Copy the built proxy DLL into the game directory. The Windows DLL search order
 loads the application directory before system32, so the proxy wins.
 
+## Featured in
+
+- Paper: [A SLAHP in the Face of DLL Search Order Hijacking](https://hal.science/hal-04278110) (Verdier, Laborde, Kandi, Benzekri, UbiSec 2023, [DOI 10.1007/978-981-97-1274-8_12](https://doi.org/10.1007/978-981-97-1274-8_12)). Cited as reference [12], an example of the open-source tools that can create a proxy DLL.
+- Article: [Adaptive DLL Hijacking](https://www.netspi.com/blog/technical-blog/red-teaming/adaptive-dll-hijacking/) by NetSPI. Listed under "Function Proxying" as a project that implements the technique.
+- Article: [A Proximity Chat Mod for "Among Us"](https://chrz.de/2021/01/21/a-proximity-chat-mod-for-among-us/) on chrz.de (2021). The proxy code of the mod was generated with this tool.
+- Project: [lr2_chainload](https://github.com/SayakaIsBaka/lr2_chainload), a `d3d9.dll` proxy that loads libraries into LR2. Its proxy DLL template was generated with this tool.
+- Project: [EfpseCullFix](https://github.com/CG8516/EfpseCullFix), a mod that fixes 3D model culling in Easy FPS Engine. Its proxy DLL was made with this tool.
+
 ## License
 
 Apache License 2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE). Please credit Michael Malura (malura.de) when you use this code.
