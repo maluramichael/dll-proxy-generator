@@ -60,6 +60,9 @@ loads the application directory before system32, so the proxy wins.
 - Article: [A Proximity Chat Mod for "Among Us"](https://chrz.de/2021/01/21/a-proximity-chat-mod-for-among-us/) on chrz.de (2021). The proxy code of the mod was generated with this tool.
 - Project: [lr2_chainload](https://github.com/SayakaIsBaka/lr2_chainload), a `d3d9.dll` proxy that loads libraries into LR2. Its proxy DLL template was generated with this tool.
 - Project: [EfpseCullFix](https://github.com/CG8516/EfpseCullFix), a mod that fixes 3D model culling in Easy FPS Engine. Its proxy DLL was made with this tool.
+- Project: [AmongUs-Mumble](https://github.com/StarGate01/AmongUs-Mumble), the proximity voice chat mod for Among Us behind the chrz.de article. Its proxy DLL prototypes were generated with this tool.
+- Project: [RMHook-Win](https://github.com/NohamR/RMHook-Win), a hook that points the reMarkable desktop app to a self-hosted cloud server. Its initial proxy DLL code was generated with this tool.
+- Project: [DllProxyGenerator](https://github.com/z16166/DllProxyGenerator) by z16166, a C++20 generator with x64 support that credits this project.
 
 ## License
 
